@@ -1,0 +1,507 @@
+:root {
+    --main-font: "Montserrat", sans-serif;
+    --second-font: "Poppins", sans-serif;
+    --main-color: #343434;
+    --sec-color: #1C1C1C;
+    --third-color: #F4F4F4;
+    --forth-color: #5C5C5C;
+    --bg-gray: #F7F7F7;
+}
+
+.main-font {
+    font-family: var(--main-font);
+}
+
+.sec-font {
+    font-family: var(--second-font);
+}
+
+.maincolor {
+    color: var(--main-color);
+}
+
+.seccolor {
+    color: var(--sec-color-color);
+}
+
+.thirdcolor {
+    color: var(--third-color);
+}
+.bg-third{
+    background-color: var(--third-color);
+}
+
+.forthcolor {
+    color: var(--forth-color);
+}
+
+.bg-forth {
+    background-color: var(--forth-color);
+}
+
+.bg-gray {
+    background-color: var(--bg-gray);
+}
+
+/* ------------------------------------------------------- */
+/* ==================nav================== */
+.navbar-default {
+    padding: 20px 0 30px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 99;
+}
+
+.nav-scroll {
+    background: #fff;
+    box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.05);
+    min-height: 60px;
+    line-height: 60px;
+    padding: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    transition: all 0.5s;
+}
+.nav-scroll .navbar-nav > li > a:after {
+    background: #222 !important;
+}
+.nav-scroll a{
+    color: #111 !important;
+}
+.nav-scroll .navbar-nav > li > a {
+    color: #111 !important;
+}
+
+.nav-bar a.navbar-brand {
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.nav-bar ul li a {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+}
+
+.navbar-default .navbar-nav li a.active:after {
+    width: 100%;
+}
+
+.navbar-default .navbar-nav li a::after {
+    content: "";
+    width: 0;
+    height: 2px;
+    background: #fff;
+    position: absolute;
+    bottom: 7px;
+    left: 0;
+    transition: all 0.5s;
+}
+
+/* =================home================== */
+section.home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(./../images/bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.home .home-contant .home-contant-inner h3 {
+    font-size: 50px;
+    line-height: 55px;
+}
+
+.home .home-contant .home-contant-inner p {
+    font-size: 60px;
+    line-height: 72px;
+}
+
+.home .home-contant .home-contant-inner .social-icons .icon-box {
+    font-size: 14px;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* ===========about============== */
+.about .about-image::after {
+    content: "";
+    width: 80%;
+    height: 80%;
+    position: absolute;
+    left: -20px;
+    bottom: -10%;
+    background-image: url(./../images/dots.png);
+    background-repeat: repeat;
+    z-index: -1;
+}
+
+.about .about-right-side h3 {
+    font-size: 30px;
+    line-height: 33px;
+    font-weight: 800;
+}
+
+.about .about-right-side span {
+    color: #999;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.about .about-right-side p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.about .about-right-side a .buton {
+    border: 1px solid var(--sec-color);
+    border-radius: 5px;
+    font-size: 13px;
+    transition: all 0.5s;
+}
+
+.about .about-right-side a .b1 {
+    background-color: var(--sec-color);
+    color: #fff;
+}
+
+.about .about-right-side a .b2 {
+    background-color: #fff;
+    color: var(--sec-color);
+}
+
+.about .about-right-side a:hover .b1 {
+    background-color: #fff;
+    color: var(--sec-color);
+}
+
+.about .about-right-side a:hover .b2 {
+    background-color: var(--sec-color);
+    color: #fff;
+}
+
+/* =============services============= */
+section.services {
+    padding: 100px 0px 70px 0px;
+}
+
+.main-title h2 {
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    margin-bottom: 80px;
+    display: inline-block;
+    z-index: 4;
+}
+
+.main-title h2::after {
+    content: "";
+    width: 100%;
+    height: 30px;
+    background-image: url(./../images/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    z-index: -1;
+}
+
+.services .services-card span {
+    font-size: 30px;
+    margin-bottom: 20px;
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    transition: all 0.5s;
+}
+
+.services .services-card h3 {
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 20px;
+}
+
+.services .services-card p {
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+    color: #748182;
+    word-spacing: 2px;
+}
+
+.services .services-card:hover span {
+    background: var(--sec-color);
+    color: #f4f4f4;
+}
+
+/* ============portfolio================ */
+.portfolio .port-overlay {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    background: rgba(255, 255, 255, 0.95);
+    opacity: 0;
+    transition: all 0.5s;
+    z-index: 2;
+    transform: translateY(10px);
+}
+
+.portfolio .port-img:hover .port-overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.portfolio .port-img .port-overlay h4 {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 13px;
+}
+
+.portfolio .port-img .icons i {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 28px;
+    border-radius: 50%;
+    border: 1px solid #111;
+    background: #111;
+    color: #eee;
+    font-size: 14px;
+}
+
+.portoflio button.port-btn {
+    margin: 0 15px;
+    color: #222;
+    font-weight: 700;
+    font-size: 16px;
+    position: relative;
+    z-index: 2;
+}
+
+.nav-link-e {
+    display: block;
+    margin: 0px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #222;
+    text-decoration: none;
+    background: 0 0;
+    border: 0;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out;
+}
+
+.portfolio button.port-btn::before {
+    content: "";
+    width: 0;
+    height: 2px;
+    background: #111;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: all 0.4s;
+    z-index: -1;
+}
+
+.portfolio button.port-btn.active::before {
+    width: 95%;
+}
+
+.portfolio .port-img .icons i:hover {
+    background: #eee;
+    color: #111;
+}
+
+/* ============carousel============ */
+section.carousel {
+    padding-block: 8rem;
+}
+
+.carousel-indicators [data-bs-target] {
+    box-sizing: content-box;
+    flex: 0 1 auto;
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    margin-right: 8px;
+    margin-left: 8px;
+    text-indent: -999px;
+    cursor: pointer;
+    background-color: #d6d6d6;
+    background-clip: padding-box;
+    border: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    opacity: .5;
+    transition: opacity .6s ease;
+}
+
+.carousel-indicators .active {
+    opacity: 1;
+    background-color: #869791;
+}
+
+.carousel .developer-info .Carousel-image {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px;
+}
+
+.carousel .developer-info .carousel-contant p {
+    font-size: 15px;
+    color: #748182;
+    line-height: 24px;
+}
+
+.carousel .developer-info .carousel-contant h1 {
+    font-size: 16px !important;
+    font-weight: 600;
+    margin: 30px 0 5px;
+}
+
+.carousel .developer-info .carousel-contant span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+/* ============numbers=========== */
+section.num {
+    padding: 100px 0px 70px 0px;
+}
+
+section.num .num-item div.num-icon {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+section.num .num-item p span {
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 33px;
+}
+
+section.num .num-item p.words {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 24px;
+    margin-bottom: 30px;
+    color: #748182;
+}
+
+/* ============team=========== */
+section.team {
+    padding: 100px 0px 70px 0px;
+}
+
+.team .team-card .card-img .card-overlayer {
+    background-color: rgba(255, 255, 255, 0.95);
+    position: absolute;
+    text-align: center;
+    inset: 5px;
+    opacity: 0;
+    transition: all 0.5s;
+    transform: rotateY(180deg) scale(0.5, 0.5);
+}
+
+.team .team-card .card-inner .card-img img {
+    transition: all 0.5s ease;
+}
+
+.team .team-card .card-inner .card-img:hover img {
+    transform: scale(1.2);
+}
+
+.team .team-card .card-inner:hover .card-overlayer {
+    cursor: pointer;
+    opacity: 1;
+    transform: rotateY(0deg) scale(1, 1);
+}
+
+.team .team-card .card-overlayer .card-icons a {
+    border: 1px solid #000;
+    font-size: 20px;
+    height: 40px;
+    width: 40px;
+    line-height: 40px;
+}
+
+.team .team-card .card-overlayer .card-icons a.hover:hover {
+    color: black !important;
+    background-color: white !important;
+}
+
+.team .team-card .card-inner .card-contant h4 {
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 28px;
+}
+
+.team .team-card .card-inner .card-contant h5 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 22px;
+}
+
+/* ============contact============ */
+section.contact {
+    padding: 100px 0px 70px 0px;
+}
+
+.contact .contact-card .cont-inner-icon span {
+    font-size: 25px;
+    margin-bottom: 15px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    transition: all 0.5s;
+}
+.contact .contact-card .cont-inner-icon:hover span{
+    background-color: black;
+    color: white;
+}
+.contact .contact-card .cont-inner-icon h5{
+    font-size: 16px;
+    line-height: 18px;
+    font-weight: 700;
+}
+.contact .contact-card .cont-inner-icon p{
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 400;
+    color: rgb(116, 129, 130);
+}
+.contact form .form-inputs input, textarea{
+    background-color: var(--third-color);
+}
+/* ==========foooter============ */
+
+footer p{
+    color: #748182;
+    font-size: 13px;
+    line-height: 21px;
+    font-weight: 400;
+}
